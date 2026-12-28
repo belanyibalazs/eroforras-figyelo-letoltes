@@ -4,7 +4,7 @@
   <a href="https://github.com/belanyibalazs/eroforras-figyelo-letoltes/releases/latest/download/Eroforras-figyelo.exe"><img src="kepek/letoltes-gomb.svg" width="720" alt="Letöltés Windowsra"></a>
 </p>
 
-<p align="center">Windows 10 vagy 11, 64 bites. Rendszergazdai jog nem kell hozzá.</p>
+<p align="center">64 bites Windows kell hozzá. Rendszergazdai jog nem kell.</p>
 
 Windows-program, amely a háttérben figyeli a gépedet, és érthetően elmondja, mi lassítja vagy fagyasztja le, és mit tehetsz ellene. Megmutatja programonként, mi eszi a processzort, a memóriát, a videókártyát és a lemezt, és megjegyzi, mikor volt fagyás, akadás vagy kékhalál, és mi volt a valószínű oka.
 
